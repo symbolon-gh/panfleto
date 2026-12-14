@@ -6,9 +6,6 @@ translation_key: references
 permalink: /references.html
 credits: false
 toc: false
-heading: Referencias
-sub-heading: Panfleto, Calle y Memoria
-padding: 3em
 ---
 
 ## Referencias
