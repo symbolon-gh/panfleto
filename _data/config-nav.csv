@@ -1,9 +1,10 @@
 display_name,stub,dropdown_parent
 Inicio,/,
+Acerca de,/about.html,
 Explorar,/browse.html,
 Temas,/subjects.html,
 Lugares,/locations.html,
 Mapa,/map.html,
 Cronología,/timeline.html,
 Datos,/data.html,
-Acerca de,/about.html,
+Referencias,/references.html,
