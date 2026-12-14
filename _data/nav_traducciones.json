@@ -7,7 +7,8 @@
     "Mapa": "Map",
     "Cronología": "Timeline",
     "Datos": "Data",
-    "Acerca de": "About"
+    "Acerca de": "About",
+    "Referencias": "References"
   },
   "fr": {
     "Inicio": "Accueil",
@@ -17,6 +18,7 @@
     "Mapa": "Carte",
     "Cronología": "Chronologie",
     "Datos": "Données",
-    "Acerca de": "À propos"
+    "Acerca de": "À propos",
+    "Referencias": "Références"
   }
 }
